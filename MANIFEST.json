@@ -1,0 +1,142 @@
+{
+  "generated_utc": "2026-12-03T15:23:59Z",
+  "file_count": 27,
+  "total_bytes": 315441,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 43,
+      "sha256": "db6e1045373ed356b3a8011c185019377658ade2f91da8d236b01ad4a4ceccd9"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 1129,
+      "sha256": "3cfa5c483e6b583decba4b291d38ab2170c002ed27fae6ca85e3491cac30d41d"
+    },
+    {
+      "path": "data/processed/analysis_stdout.json",
+      "bytes": 5848,
+      "sha256": "3811c2573995c05b3a44db1c09ac9d7fff6702c15af55d2f6eb981af0ec5990f"
+    },
+    {
+      "path": "data/processed/results.json",
+      "bytes": 51164,
+      "sha256": "9ed4cc76be54abb043bd642451f5770d09499af6c707826fbf9bd6282157f9f8"
+    },
+    {
+      "path": "data/processed/table_ablation.csv",
+      "bytes": 1010,
+      "sha256": "f9fbfdd691debd2f383ca1411c177fa0ec15489132d84f397f7cc16ebd6107aa"
+    },
+    {
+      "path": "data/processed/table_species.csv",
+      "bytes": 345,
+      "sha256": "ad6b168366b5fda9a5e4c52619b390e5995eaf504609a8782b0077c0f676531c"
+    },
+    {
+      "path": "data/raw/download_manifest.json",
+      "bytes": 1327,
+      "sha256": "0199a47bc4ad2dea64beb84a1c807167cf251f5681d721abe00660621cc2006d"
+    },
+    {
+      "path": "data/raw/gbif_occurrences_raw.csv",
+      "bytes": 35765,
+      "sha256": "9ef1d0ec99d19d768432c3a2fea4287d52045e9a6e4485a7a900023ec1fb22fc"
+    },
+    {
+      "path": "data/raw/gbif_thinned.csv",
+      "bytes": 20582,
+      "sha256": "7c2441436f6d0a8a67e5339fc47816479d9feb40c8eb7e8417247d6cd2a61cd9"
+    },
+    {
+      "path": "data/raw/power_climatology_by_cell.json",
+      "bytes": 49240,
+      "sha256": "6527624d50610d19a1244aa485a47067fc923c8ddd4e6550c5f0a7f6eec1b789"
+    },
+    {
+      "path": "data/raw/station_bias_table.csv",
+      "bytes": 24338,
+      "sha256": "8b70623a6b451c141e5acd699812f7f968f3ed1ab08f539b32cada296da1c2d1"
+    },
+    {
+      "path": "data/raw/station_elevation_correction.csv",
+      "bytes": 8065,
+      "sha256": "873dc7b51566230e6173927844ea12b60f9fc54f8c5e3102bb080f9cee2b1eda"
+    },
+    {
+      "path": "DATA_LICENSE.md",
+      "bytes": 595,
+      "sha256": "7f190232afb8453b0a9d7cc72e4522d0f1c1c3e2816b87e806d9cfe55be2dc94"
+    },
+    {
+      "path": "figures/Fig1_station_bias.svg",
+      "bytes": 8734,
+      "sha256": "73ed1df6367e73f4988cd2fa58d75b3483222c510bdba171139e379cbe750e13"
+    },
+    {
+      "path": "figures/Fig2_operator.svg",
+      "bytes": 2704,
+      "sha256": "e34bb58002868d696c6380d30fe255aca0c7f62fc0e5a45f2b255e101e418633"
+    },
+    {
+      "path": "figures/Fig3_elevation_offsets.svg",
+      "bytes": 21102,
+      "sha256": "94dcbed0d5a8e92d77e6446377a69d564e9d5d6fd8cd7f8805201c545efe4221"
+    },
+    {
+      "path": "figures/Fig4_niche_temperature.svg",
+      "bytes": 7199,
+      "sha256": "c18bc6099ae03f8d1690a9f99b80eb44c64a0b1414837a73594a3d7c2e457561"
+    },
+    {
+      "path": "figures/Fig5_suitability_maps.svg",
+      "bytes": 23301,
+      "sha256": "ce10166ddd81a1605072fbf0efee7d24c126a3ec3ab83ef46e9e406e20dad44d"
+    },
+    {
+      "path": "figures/Fig6_ablation.svg",
+      "bytes": 6667,
+      "sha256": "222f7d7c3fd45ad37dc10391bffb0cbf0ba1334b6f4228465134de99f4a91d94"
+    },
+    {
+      "path": "figures/Fig7_bootstrap.svg",
+      "bytes": 2799,
+      "sha256": "e6186b1e661e430c6b60280ecd0794ddeda446d6262bbe85c9609e0057930ac4"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1077,
+      "sha256": "a21464b297872be750d0c4cfbc9773e76acbf372dcf354c476240d823090ef9e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2074,
+      "sha256": "88aff9086386842b11f3817d560275b2505664ed4ae48f199c827c29e6ae3f0f"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 644,
+      "sha256": "d3478400e8d02e086d003a68685f2e351043797926722178a76d592efc2759b4"
+    },
+    {
+      "path": "scripts/01_download_public_data.py",
+      "bytes": 9406,
+      "sha256": "9ee574a2caf5591210e8525e0c346e5d9fd863bc713f62643fb9a95a164bbc2e"
+    },
+    {
+      "path": "scripts/02_analysis.py",
+      "bytes": 14474,
+      "sha256": "fb79698acc96d0eae63a231ecf4e60bd798323eca2eac0e5d0d9cca1811d0ed8"
+    },
+    {
+      "path": "scripts/03_figures.py",
+      "bytes": 12991,
+      "sha256": "be2a44f715a1d64924f7471f69d6b0b6c8f10b13fde1afeb8731d358f9fc9523"
+    },
+    {
+      "path": "scripts/04_md_to_html.py",
+      "bytes": 2818,
+      "sha256": "546956f9b513f2262ecaca1ff970855bab41108a883255927b6c8120042bb856"
+    }
+  ]
+}
