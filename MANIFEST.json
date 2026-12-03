@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T15:23:59Z",
+  "generated_utc": "2026-12-03T22:57:43Z",
   "file_count": 27,
-  "total_bytes": 315441,
+  "total_bytes": 315474,
   "files": [
     {
       "path": ".gitignore",
@@ -10,8 +10,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1129,
-      "sha256": "3cfa5c483e6b583decba4b291d38ab2170c002ed27fae6ca85e3491cac30d41d"
+      "bytes": 1127,
+      "sha256": "7b769d2c2e08cc2d496176b187099bef52f1df6dac3373ee2a5509f775762178"
     },
     {
       "path": "data/processed/analysis_stdout.json",
@@ -110,8 +110,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2074,
-      "sha256": "88aff9086386842b11f3817d560275b2505664ed4ae48f199c827c29e6ae3f0f"
+      "bytes": 2109,
+      "sha256": "258c054360d6cc714e510986f346704e4eec8d8f03289830b2e1260a857518cf"
     },
     {
       "path": "REPRODUCE.md",
