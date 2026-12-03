@@ -5,7 +5,7 @@ Research data and code for the manuscript *A topographic referencing operator re
 ## Public archive
 
 The complete deposit is publicly accessible at
-https://topo-reference-data.app.workbuddy.host/?sharecode=JAV5OMEIWA
+https://github.com/GSCILD/rsif-topographic-referencing
 with per-file SHA-256 checksums in `MANIFEST.json`.
 
 ## Contents
