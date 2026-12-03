@@ -1,0 +1,157 @@
+﻿site,latitude,longitude,elevation,tags,pair,n,obs_mean,model_mean,bias,mae,rmse,r,rel_bias_pct,cv_obs_pct,cv_model_pct
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,power_tmax,1245,19.339,16.969,-2.37,2.867,3.667,0.9724,-12.26,59.22,61.94
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,openmeteo_tmax,1245,19.339,17.019,-2.32,2.577,3.36,0.9781,-12.0,59.22,60.37
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,power_tmin,783,10.064,8.531,-1.533,1.856,2.294,0.9865,-15.24,102.95,103.38
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,openmeteo_tmin,783,10.064,11.26,1.196,1.645,2.085,0.9863,11.88,102.95,101.28
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,power_tavg,2178,13.424,12.129,-1.295,1.621,2.002,0.9917,-9.65,85.13,87.43
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,openmeteo_tavg,2178,13.424,9.375,-4.05,4.097,4.574,0.9827,-30.17,85.13,85.16
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,power_tavg_vs_isd,2184,139.908,12.125,-127.783,137.986,167.344,0.9348,-91.33,85.03,8.38
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,openmeteo_tavg_vs_isd,2184,139.908,9.368,-130.54,140.229,169.672,0.9304,-93.3,85.03,8.17
+Beijing,39.9042,116.4074,55.0,china|capital|east-asia,openmeteo_vs_power_ghi,2192,4.064,3.919,-0.145,0.557,0.703,0.9398,-3.57,47.5,39.87
+Shanghai,31.2304,121.4737,4.0,china|east-asia,power_tmax,1841,22.998,21.709,-1.289,1.813,2.526,0.9708,-5.6,39.35,37.66
+Shanghai,31.2304,121.4737,4.0,china|east-asia,openmeteo_tmax,1841,22.998,21.308,-1.689,1.936,2.744,0.9711,-7.35,39.35,38.83
+Shanghai,31.2304,121.4737,4.0,china|east-asia,power_tmin,1980,13.549,14.051,0.501,1.279,1.613,0.9867,3.7,69.51,67.95
+Shanghai,31.2304,121.4737,4.0,china|east-asia,openmeteo_tmin,1980,13.549,13.811,0.262,1.4,1.849,0.9811,1.94,69.51,66.85
+Shanghai,31.2304,121.4737,4.0,china|east-asia,power_tavg,2148,17.917,17.622,-0.295,1.061,1.352,0.9889,-1.65,49.55,49.18
+Shanghai,31.2304,121.4737,4.0,china|east-asia,openmeteo_tavg,2148,17.917,15.325,-2.592,2.685,3.174,0.9811,-14.47,49.55,52.21
+Shanghai,31.2304,121.4737,4.0,china|east-asia,power_tavg_vs_isd,2161,180.002,17.653,-162.349,162.682,182.728,0.9474,-90.19,51.21,4.89
+Shanghai,31.2304,121.4737,4.0,china|east-asia,openmeteo_tavg_vs_isd,2161,180.002,15.357,-164.646,164.918,184.581,0.9391,-91.47,51.21,5.19
+Shanghai,31.2304,121.4737,4.0,china|east-asia,openmeteo_vs_power_ghi,2192,3.816,3.932,0.116,0.456,0.601,0.9506,3.03,49.77,47.95
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,power_tmax,931,27.001,26.78,-0.22,2.262,2.891,0.883,-0.82,22.65,18.95
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,openmeteo_tmax,931,27.001,24.836,-2.165,2.526,3.238,0.9193,-8.02,22.65,21.25
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,power_tmin,1812,18.601,19.003,0.401,1.13,1.448,0.9776,2.16,34.94,35.51
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,openmeteo_tmin,1812,18.601,19.584,0.982,1.321,1.756,0.9751,5.28,34.94,32.95
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,power_tavg,2179,23.966,23.378,-0.588,1.498,1.833,0.9602,-2.45,25.59,23.37
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,openmeteo_tavg,2179,23.966,20.279,-3.687,3.748,4.173,0.9496,-15.39,25.59,25.78
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,power_tavg_vs_isd,2184,238.219,23.367,-214.853,214.853,222.194,0.9534,-90.19,26.01,2.35
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,openmeteo_tavg_vs_isd,2184,238.219,20.265,-217.954,217.954,225.071,0.9456,-91.49,26.01,2.59
+Guangzhou,23.1291,113.2644,41.0,china|south-asia|subtropical,openmeteo_vs_power_ghi,2192,3.861,4.161,0.3,0.598,0.789,0.8922,7.77,41.51,39.42
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,power_tmax,1850,18.139,11.921,-6.218,6.219,6.597,0.952,-34.28,34.73,38.98
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,openmeteo_tmax,1850,18.139,14.997,-3.142,3.17,3.59,0.9635,-17.32,34.73,35.75
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,power_tmin,2052,3.394,-1.63,-5.024,5.073,5.597,0.9478,-148.03,217.13,183.47
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,openmeteo_tmin,2052,3.394,2.99,-0.403,2.029,2.651,0.9346,-11.88,217.13,202.16
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,power_tavg,2147,10.251,4.792,-5.459,5.46,5.734,0.9666,-53.25,66.73,64.87
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,openmeteo_tavg,2147,10.251,4.156,-6.095,6.208,6.755,0.9052,-59.46,66.73,62.37
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,power_tavg_vs_isd,2161,117.955,4.795,-113.16,114.961,212.265,0.408,-95.93,154.5,5.63
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,openmeteo_tavg_vs_isd,2161,117.955,4.164,-113.791,115.746,212.792,0.3883,-96.47,154.5,5.41
+Lhasa,29.652,91.1721,3649.0,china|tibet|plateau|high-altitude|solar,openmeteo_vs_power_ghi,2192,5.425,5.82,0.394,0.589,0.826,0.8381,7.27,22.85,24.05
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,power_tmax,1845,14.831,13.567,-1.264,1.955,2.752,0.9711,-8.52,67.72,69.03
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,openmeteo_tmax,1845,14.831,12.138,-2.693,2.744,3.418,0.9802,-18.16,67.72,71.1
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,power_tmin,2015,-0.742,0.796,1.538,2.484,3.129,0.9701,-207.34,-1383.02,-1192.74
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,openmeteo_tmin,2015,-0.742,0.396,1.138,1.944,2.548,0.9758,-153.31,-1383.02,-1403.16
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,power_tavg,2146,6.852,7.115,0.263,1.18,1.538,0.9889,3.83,147.07,142.25
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,openmeteo_tavg,2146,6.852,2.327,-4.526,4.631,5.092,0.9728,-66.05,147.07,142.31
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,power_tavg_vs_isd,2158,72.781,7.131,-65.65,97.665,134.579,0.8018,-90.2,171.98,13.38
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,openmeteo_tavg_vs_isd,2158,72.781,2.34,-70.441,99.557,137.11,0.7868,-96.79,171.98,13.38
+Golmud,36.4167,94.9,2809.0,china|qinghai|plateau|solar|Golmud city; WMO 52818; one of the strongest PV sites in China,openmeteo_vs_power_ghi,2192,5.169,5.333,0.164,0.485,0.676,0.9286,3.18,34.21,31.39
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,power_tmax,1842,14.624,16.961,2.337,3.653,4.611,0.9604,15.98,97.37,91.62
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,openmeteo_tmax,1842,14.624,12.828,-1.796,2.237,3.3,0.982,-12.28,97.37,100.02
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,power_tmin,2029,3.57,5.716,2.146,2.753,3.922,0.9764,60.13,369.2,314.68
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,openmeteo_tmin,2029,3.57,3.487,-0.083,1.712,2.233,0.9856,-2.32,369.2,362.64
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,power_tavg,2147,8.811,10.989,2.177,2.417,3.444,0.985,24.71,157.93,142.37
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,openmeteo_tavg,2147,8.811,5.452,-3.359,4.105,4.711,0.9782,-38.12,157.93,136.36
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,power_tavg_vs_isd,2165,88.706,10.988,-77.719,129.116,150.486,0.966,-87.61,158.9,14.12
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,openmeteo_tavg_vs_isd,2165,88.706,5.46,-83.246,131.463,153.919,0.959,-93.84,158.9,13.52
+Urumqi,43.783,87.617,919.0,china|xinjiang|northwest|continental,openmeteo_vs_power_ghi,2192,4.326,4.357,0.031,0.435,0.576,0.9598,0.72,47.24,44.35
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,power_tmax,1851,18.834,19.047,0.213,1.817,2.331,0.9882,1.13,65.77,72.11
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,openmeteo_tmax,1851,18.834,17.747,-1.087,1.623,2.137,0.9915,-5.77,65.77,69.97
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,power_tmin,2045,3.618,7.585,3.967,4.192,4.59,0.9797,109.67,309.9,318.4
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,openmeteo_tmin,2045,3.618,5.877,2.26,2.634,3.084,0.9846,62.47,309.9,325.94
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,power_tavg,2147,11.456,13.254,1.798,2.184,2.625,0.9897,15.69,105.66,111.61
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,openmeteo_tavg,2147,11.456,7.59,-3.866,3.917,4.455,0.9839,-33.74,105.66,99.69
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,power_tavg_vs_isd,2163,116.391,13.276,-103.115,128.903,156.681,0.9264,-88.59,111.46,10.97
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,openmeteo_tavg_vs_isd,2163,116.391,7.612,-108.779,132.96,161.421,0.9219,-93.46,111.46,9.8
+Kuqa,41.717,82.95,1100.0,china|xinjiang|tarim|solar,openmeteo_vs_power_ghi,2192,4.357,4.248,-0.109,0.49,0.648,0.9406,-2.5,42.73,38.04
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,power_tmax,990,13.931,9.763,-4.168,4.37,5.234,0.9718,-29.92,95.63,95.9
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,openmeteo_tmax,990,13.931,12.395,-1.535,2.17,3.043,0.9805,-11.02,95.63,91.99
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,power_tmin,974,4.202,2.441,-1.761,2.204,2.657,0.9851,-41.91,270.12,256.81
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,openmeteo_tmin,974,4.202,6.428,2.226,2.401,2.885,0.9872,52.99,270.12,259.62
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,power_tavg,2179,7.658,5.165,-2.492,2.629,3.007,0.9911,-32.55,165.35,163.16
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,openmeteo_tavg,2179,7.658,3.656,-4.001,4.081,4.635,0.983,-52.25,165.35,159.2
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,power_tavg_vs_isd,2184,83.072,5.152,-77.92,121.679,145.236,0.8938,-93.8,160.85,15.03
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,openmeteo_tavg_vs_isd,2184,83.072,3.641,-79.432,122.812,146.395,0.8829,-95.62,160.85,14.67
+Hohhot,40.817,111.683,1065.0,china|inner-mongolia|plateau|wind|Hohhot; WMO 53463; ISD record is BAITA,openmeteo_vs_power_ghi,2192,4.7,4.255,-0.445,0.619,0.784,0.9618,-9.47,44.11,35.9
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,power_tmax,1272,18.891,16.882,-2.009,2.432,3.163,0.9813,-10.63,67.16,66.66
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,openmeteo_tmax,1272,18.891,16.296,-2.595,2.664,3.263,0.9897,-13.74,67.16,70.68
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,power_tmin,1474,1.426,5.441,4.015,4.223,4.881,0.9759,281.54,840.59,755.34
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,openmeteo_tmin,1474,1.426,4.525,3.099,3.234,3.735,0.9853,217.28,840.59,855.48
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,power_tavg,1571,10.553,11.249,0.695,1.653,2.089,0.9873,6.59,116.58,112.84
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,openmeteo_tavg,1571,10.553,6.344,-4.21,4.247,4.766,0.9842,-39.89,116.58,110.02
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,power_tavg_vs_isd,1575,106.964,11.252,-95.712,124.357,153.803,0.9323,-89.48,122.89,11.13
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,openmeteo_tavg_vs_isd,1575,106.964,6.344,-100.621,127.032,157.156,0.928,-94.07,122.89,10.85
+Dunhuang,40.15,94.683,1140.0,china|gansu|desert|solar|Dunhuang; WMO 52418; note the ISD record closed 2023-04-28,openmeteo_vs_power_ghi,2192,4.901,4.444,-0.457,0.617,0.805,0.9526,-9.33,40.07,32.31
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,power_tmax,1066,17.958,17.532,-0.426,1.973,2.715,0.9781,-2.37,66.03,70.44
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,openmeteo_tmax,1066,17.958,16.942,-1.016,1.782,2.514,0.983,-5.66,66.03,69.02
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,power_tmin,1992,6.257,7.429,1.172,1.926,2.428,0.9808,18.73,173.87,168.89
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,openmeteo_tmin,1992,6.257,6.763,0.506,1.501,1.896,0.9858,8.09,173.87,170.29
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,power_tavg,2179,13.813,13.435,-0.378,1.261,1.586,0.9917,-2.74,83.65,86.0
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,openmeteo_tavg,2179,13.813,8.483,-5.33,5.342,5.841,0.9807,-38.59,83.65,76.43
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,power_tavg_vs_isd,2184,139.989,13.421,-126.568,140.402,168.219,0.9469,-90.41,87.16,8.48
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,openmeteo_tavg_vs_isd,2184,139.989,8.469,-131.519,144.398,172.827,0.9398,-93.95,87.16,7.54
+Kashgar,39.467,75.983,1380.0,china|xinjiang|solar|Kashi; WMO 51709,openmeteo_vs_power_ghi,2192,4.676,4.617,-0.059,0.532,0.687,0.9346,-1.27,41.12,37.51
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,power_tmax,1844,18.939,16.899,-2.04,2.493,3.412,0.9755,-10.77,62.27,65.33
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,openmeteo_tmax,1844,18.939,17.128,-1.811,2.116,3.008,0.9797,-9.56,62.27,63.25
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,power_tmin,2015,4.087,3.652,-0.435,1.676,2.117,0.9824,-10.63,271.23,267.25
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,openmeteo_tmin,2015,4.087,4.698,0.611,1.646,2.126,0.985,14.95,271.23,284.3
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,power_tavg,2149,11.324,10.152,-1.172,1.598,2.083,0.9899,-10.35,99.21,104.07
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,openmeteo_tavg,2149,11.324,6.12,-5.204,5.215,5.643,0.9811,-45.95,99.21,99.22
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,power_tavg_vs_isd,2163,116.279,10.168,-106.111,124.333,161.039,0.8314,-91.26,112.46,10.12
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,openmeteo_tavg_vs_isd,2163,116.279,6.138,-110.141,127.133,164.107,0.8246,-94.72,112.46,9.65
+Yinchuan,38.467,106.2,1112.0,china|ningxia|desert|Yinchuan / Hedong; WMO 53614,openmeteo_vs_power_ghi,2192,4.803,4.258,-0.545,0.72,0.908,0.9557,-11.35,42.47,32.07
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,power_tmax,1849,20.726,18.759,-1.967,2.394,3.048,0.98,-9.49,56.02,56.33
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,openmeteo_tmax,1849,20.726,19.568,-1.158,1.61,2.287,0.9876,-5.59,56.02,58.96
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,power_tmin,2073,8.539,7.981,-0.558,2.017,2.52,0.974,-6.54,126.11,119.29
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,openmeteo_tmin,2073,8.539,7.231,-1.309,1.752,2.218,0.9862,-15.32,126.11,126.63
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,power_tavg,2146,14.52,13.148,-1.372,1.767,2.115,0.9895,-9.45,76.58,76.19
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,openmeteo_tavg,2146,14.52,8.647,-5.873,5.875,6.325,0.9774,-40.44,76.58,74.28
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,power_tavg_vs_isd,2163,145.335,13.175,-132.16,141.452,165.77,0.9893,-90.93,76.38,7.6
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,openmeteo_tavg_vs_isd,2163,145.335,8.674,-136.662,145.12,169.625,0.9772,-94.03,76.38,7.41
+Hotan,37.133,79.933,1375.0,china|xinjiang|solar|Hotan; WMO 51828,openmeteo_vs_power_ghi,2192,4.953,4.561,-0.392,0.691,0.882,0.9083,-7.92,36.63,28.86
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,power_tmax,1845,23.021,18.946,-4.075,4.899,5.591,0.9772,-17.7,70.9,62.18
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,openmeteo_tmax,1845,23.021,21.674,-1.347,1.583,2.205,0.9943,-5.85,70.9,71.32
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,power_tmin,2081,11.226,8.082,-3.144,4.009,4.649,0.9774,-28.01,126.68,109.22
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,openmeteo_tmin,2081,11.226,11.461,0.235,1.387,1.757,0.9927,2.09,126.68,128.46
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,power_tavg,2145,17.4,13.494,-3.906,4.501,4.953,0.9852,-22.45,87.93,77.75
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,openmeteo_tavg,2145,17.4,13.035,-4.365,4.473,5.042,0.9903,-25.09,87.93,79.27
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,power_tavg_vs_isd,2164,174.449,13.536,-160.912,181.366,212.894,0.9852,-92.24,87.54,7.74
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,openmeteo_tavg_vs_isd,2164,174.449,13.077,-161.372,181.175,213.024,0.9902,-92.5,87.54,7.89
+Turpan,42.933,89.2,37.0,china|xinjiang|desert|extreme-heat|Turpan; WMO 51573; one of the hottest and sunniest basins on Earth,openmeteo_vs_power_ghi,2192,4.636,4.192,-0.444,0.598,0.763,0.9613,-9.57,44.29,37.07
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,power_tmax,1841,17.013,17.566,0.553,2.127,2.702,0.9822,3.25,70.43,77.32
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,openmeteo_tmax,1841,17.013,15.187,-1.826,2.13,2.908,0.9837,-10.73,70.43,73.33
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,power_tmin,2042,1.658,4.906,3.249,3.362,3.877,0.9832,195.95,690.32,698.97
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,openmeteo_tmin,2042,1.658,3.591,1.933,2.189,2.665,0.9874,116.61,690.32,700.52
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,power_tavg,2148,9.337,11.099,1.762,2.002,2.45,0.9922,18.87,126.13,134.32
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,openmeteo_tavg,2148,9.337,4.939,-4.398,4.432,4.873,0.9846,-47.1,126.13,119.79
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,power_tavg_vs_isd,2166,103.672,11.108,-92.564,124.381,228.281,0.5332,-89.29,207.5,12.07
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,openmeteo_tavg_vs_isd,2166,103.672,4.952,-98.72,128.392,231.452,0.5328,-95.22,207.5,10.76
+Jiuquan,39.767,98.483,1478.0,china|gansu|desert|solar|Jiuquan / Suzhou; WMO 52533; major PV base,openmeteo_vs_power_ghi,2192,4.699,4.48,-0.219,0.531,0.695,0.943,-4.67,40.18,33.63
+Albuquerque,35.0844,-106.6504,1619.0,usa|sunbelt|high-irradiance,power_tmax,2192,21.921,22.463,0.542,1.08,1.445,0.991,2.47,45.2,45.6
+Albuquerque,35.0844,-106.6504,1619.0,usa|sunbelt|high-irradiance,openmeteo_tmax,2192,21.921,22.064,0.143,1.296,1.992,0.9806,0.65,45.2,46.28
+Albuquerque,35.0844,-106.6504,1619.0,usa|sunbelt|high-irradiance,power_tmin,2192,7.94,7.104,-0.836,1.705,2.145,0.9752,-10.53,112.11,110.92
+Albuquerque,35.0844,-106.6504,1619.0,usa|sunbelt|high-irradiance,openmeteo_tmin,2192,7.94,8.301,0.361,1.382,1.817,0.9803,4.54,112.11,113.3
+Albuquerque,35.0844,-106.6504,1619.0,usa|sunbelt|high-irradiance,power_tavg_vs_isd,2192,435.542,14.279,-421.263,421.301,430.497,0.9279,-96.72,22.42,2.23
+Albuquerque,35.0844,-106.6504,1619.0,usa|sunbelt|high-irradiance,openmeteo_tavg_vs_isd,2192,435.542,20.689,-414.853,414.901,424.071,0.9332,-95.25,22.42,2.4
+Albuquerque,35.0844,-106.6504,1619.0,usa|sunbelt|high-irradiance,openmeteo_vs_power_ghi,2192,5.475,5.571,0.095,0.375,0.519,0.9678,1.74,36.88,34.95
+Phoenix,33.4484,-112.074,331.0,usa|sunbelt|desert|high-irradiance,power_tmax,2192,31.422,30.54,-0.882,1.091,1.399,0.9934,-2.81,29.76,30.03
+Phoenix,33.4484,-112.074,331.0,usa|sunbelt|desert|high-irradiance,openmeteo_tmax,2192,31.422,30.818,-0.604,1.319,1.741,0.9847,-1.92,29.76,29.6
+Phoenix,33.4484,-112.074,331.0,usa|sunbelt|desert|high-irradiance,power_tmin,2192,18.315,15.628,-2.688,2.794,3.169,0.982,-14.67,48.45,47.24
+Phoenix,33.4484,-112.074,331.0,usa|sunbelt|desert|high-irradiance,openmeteo_tmin,2192,18.315,16.664,-1.651,1.902,2.229,0.9866,-9.02,48.45,49.85
+Phoenix,33.4484,-112.074,331.0,usa|sunbelt|desert|high-irradiance,power_tavg_vs_isd,2192,566.34,22.752,-543.587,543.587,551.879,0.8692,-95.98,18.22,1.62
+Phoenix,33.4484,-112.074,331.0,usa|sunbelt|desert|high-irradiance,openmeteo_tavg_vs_isd,2192,566.34,29.938,-536.401,536.401,544.751,0.8721,-94.71,18.22,1.67
+Phoenix,33.4484,-112.074,331.0,usa|sunbelt|desert|high-irradiance,openmeteo_vs_power_ghi,2192,5.838,5.549,-0.289,0.414,0.513,0.9783,-4.96,34.01,31.59
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,power_tmax,2192,15.465,15.174,-0.291,0.874,1.108,0.9885,-1.88,44.93,45.75
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,openmeteo_tmax,2192,15.465,14.782,-0.683,0.853,1.023,0.9945,-4.42,44.93,43.2
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,power_tmin,2192,6.993,7.253,0.26,1.37,1.715,0.9516,3.73,76.83,78.62
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,openmeteo_tmin,2192,6.993,7.745,0.753,1.191,1.565,0.9677,10.76,76.83,77.63
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,power_tavg,2178,11.42,11.187,-0.233,0.773,0.981,0.9891,-2.04,51.2,54.25
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,openmeteo_tavg,2178,11.42,9.787,-1.633,2.056,2.455,0.9496,-14.3,51.2,48.56
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,power_tavg_vs_isd,2183,203.282,11.18,-192.102,192.775,277.448,0.305,-94.5,99.39,3.06
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,openmeteo_tavg_vs_isd,2183,203.282,9.782,-193.499,194.161,278.575,0.2977,-95.19,99.39,2.74
+Utrecht,52.0907,5.1214,5.0,europe|nl|reference,openmeteo_vs_power_ghi,2192,3.055,3.114,0.059,0.373,0.536,0.9706,1.93,71.65,72.05
+Freiburg,48.0,7.85,269.0,europe|de|pvgis-reference,power_tmax,2192,17.301,13.227,-4.074,4.27,4.653,0.9644,-23.55,49.08,47.88
+Freiburg,48.0,7.85,269.0,europe|de|pvgis-reference,openmeteo_tmax,2192,17.301,16.16,-1.141,1.459,1.699,0.9899,-6.6,49.08,46.46
+Freiburg,48.0,7.85,269.0,europe|de|pvgis-reference,power_tmin,2192,6.808,4.702,-2.106,2.37,2.934,0.9497,-30.93,94.31,94.86
+Freiburg,48.0,7.85,269.0,europe|de|pvgis-reference,openmeteo_tmin,2192,6.808,7.475,0.667,1.37,1.758,0.9681,9.8,94.31,94.95
+Freiburg,48.0,7.85,269.0,europe|de|pvgis-reference,power_tavg_vs_isd,2033,140.263,8.872,-131.391,132.308,198.735,0.4886,-93.67,108.77,5.18
+Freiburg,48.0,7.85,269.0,europe|de|pvgis-reference,openmeteo_tavg_vs_isd,2033,140.263,9.908,-130.355,131.395,198.37,0.4662,-92.94,108.77,4.76
+Freiburg,48.0,7.85,269.0,europe|de|pvgis-reference,openmeteo_vs_power_ghi,2192,3.383,3.555,0.172,0.512,0.715,0.9533,5.08,66.78,67.47
