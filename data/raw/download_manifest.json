@@ -1,0 +1,49 @@
+{
+  "generated_utc": "2026-12-03T11:30:09Z",
+  "sources": {
+    "GBIF": "https://api.gbif.org/v1/occurrence/search",
+    "NASA_POWER_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point",
+    "Open_Elevation": "https://api.open-elevation.com/api/v1/lookup",
+    "station_table_source": "E:/直接投稿sci/GCEO/07_Data/elevation_correction.csv (NOAA GHCN-Daily + NASA POWER)"
+  },
+  "bbox": {
+    "south": 43.0,
+    "north": 48.0,
+    "west": 5.0,
+    "east": 16.0
+  },
+  "years": "2000,2025",
+  "species": {
+    "Marmota marmota": {
+      "common_name": "alpine marmot",
+      "gbif_api_count": 106879,
+      "downloaded_pages_offsets": [
+        0,
+        300
+      ],
+      "downloaded_unique_0.01deg": 600,
+      "thinned_cells": 67
+    },
+    "Rupicapra rupicapra": {
+      "common_name": "chamois",
+      "gbif_api_count": 416532,
+      "downloaded_pages_offsets": [
+        0,
+        300
+      ],
+      "downloaded_unique_0.01deg": 582,
+      "thinned_cells": 78
+    },
+    "Saxifraga oppositifolia": {
+      "common_name": "purple saxifrage",
+      "gbif_api_count": 25006,
+      "downloaded_pages_offsets": [
+        0,
+        300
+      ],
+      "downloaded_unique_0.01deg": 600,
+      "thinned_cells": 53
+    }
+  },
+  "station_rows_copied": 78
+}
