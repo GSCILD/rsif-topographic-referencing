@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use this software or dataset, please cite it.
+title: Research data and code for "A topographic referencing operator reveals systematic climatic-niche bias in coarse-grid temperature data"
+type: software
+version: 1.0.0
+date-released: 2026-12-03
+authors:
+  - family-names: Liu
+    given-names: Dong
+    affiliation: Jiujiang Polytechnic University of Science and Technology, Jiujiang 332020, China
+  - family-names: Liu
+    given-names: Jie
+    affiliation: School of Naval Architecture, Ocean and Energy Power Engineering, Wuhan University of Technology, Wuhan 430063, China
+repository-code: https://topo-reference-data.app.workbuddy.host/?sharecode=JAV5OMEIWA
+url: https://topo-reference-data.app.workbuddy.host/?sharecode=JAV5OMEIWA
+license: CC-BY-4.0
+abstract: >-
+  Public GBIF, NASA POWER, Open-Elevation/SRTM and GHCN-Daily derived data,
+  analysis scripts and figures supporting a reversible topographic referencing
+  operator for coarse-grid temperature and its ecological consequences.
+keywords:
+  - climate bias
+  - elevation lapse rate
+  - species distribution
+  - NASA POWER
+  - GBIF
