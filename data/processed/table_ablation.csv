@@ -1,0 +1,13 @@
+species,variant,auc_cv5,n_suitable,centroid_lat,centroid_lon,mean_elevation_m,geometric_consistency_K
+Marmota marmota,raw,0.8378,20,46.325,9.25,2332.4,4.0119
+Marmota marmota,physical_correction,0.7722,20,46.8,10.35,2510.2,0.0
+Marmota marmota,station_fitted_correction,0.7743,20,46.8,10.35,2510.2,0.0869
+Marmota marmota,shuffled_elevation_control,0.7428,20,46.525,9.225,1913.1,5.1186
+Rupicapra rupicapra,raw,0.6201,20,47.15,10.75,1797.4,3.4923
+Rupicapra rupicapra,physical_correction,0.7102,20,47.075,9.925,875.4,0.0
+Rupicapra rupicapra,station_fitted_correction,0.7078,20,47.075,9.925,875.4,0.0757
+Rupicapra rupicapra,shuffled_elevation_control,0.6138,20,47.075,10.575,1737.4,4.8834
+Saxifraga oppositifolia,raw,0.7456,20,46.2,9.2,2382.3,4.3236
+Saxifraga oppositifolia,physical_correction,0.7707,20,46.575,10.05,2575.3,0.0
+Saxifraga oppositifolia,station_fitted_correction,0.7731,20,46.575,10.125,2573.5,0.0937
+Saxifraga oppositifolia,shuffled_elevation_control,0.6233,20,46.05,8.875,2061.0,4.6702
