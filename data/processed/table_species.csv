@@ -1,0 +1,4 @@
+species,n_cells,dz_mean_m,T_raw_C,T_corr_C,delta_C,raw_p5,raw_p95,corr_p5,corr_p95,wilcoxon_p
+Marmota marmota,67,-345.4,5.441,3.196,-2.245,1.194,10.348,-1.345,7.371,6e-07
+Rupicapra rupicapra,78,-149.3,6.467,5.496,-0.97,1.348,10.562,-0.278,11.315,0.0163
+Saxifraga oppositifolia,53,-537.9,5.323,1.826,-3.496,1.022,11.954,-4.898,8.051,4.21e-07
