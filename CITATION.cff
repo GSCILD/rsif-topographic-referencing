@@ -11,8 +11,8 @@ authors:
   - family-names: Liu
     given-names: Jie
     affiliation: School of Naval Architecture, Ocean and Energy Power Engineering, Wuhan University of Technology, Wuhan 430063, China
-repository-code: https://topo-reference-data.app.workbuddy.host/?sharecode=JAV5OMEIWA
-url: https://topo-reference-data.app.workbuddy.host/?sharecode=JAV5OMEIWA
+repository-code: https://github.com/GSCILD/rsif-topographic-referencing
+url: https://github.com/GSCILD/rsif-topographic-referencing
 license: CC-BY-4.0
 abstract: >-
   Public GBIF, NASA POWER, Open-Elevation/SRTM and GHCN-Daily derived data,
